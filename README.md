@@ -38,6 +38,7 @@ Perfect as a creative front-end project showcasing animation, modular styling, a
 
 ## 🗂️ Folder Structure
 
+```
 project-root/
 │
 ├── index.html
@@ -58,6 +59,7 @@ project-root/
 │ └── /fonts
 └── /dist
 └── css
+```
 
 ---
 
